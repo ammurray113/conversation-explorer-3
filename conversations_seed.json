@@ -1,0 +1,538 @@
+[
+  {
+    "title": "Invoice Not Sending - Frustrated Customer",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, my invoices aren't sending!", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Thank you for contacting Xero support. My name is Sam. How can I help you today?", "timestamp": 2},
+      {"speaker": "Customer", "text": "I just said, my invoices aren't sending!", "timestamp": 5},
+      {"speaker": "Agent", "text": "I'm sorry to hear that. Can I please verify your account?", "timestamp": 7},
+      {"speaker": "Customer", "text": "Sure, it's Acme Ltd, user john@acme.com", "timestamp": 10},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm the issue: are you getting an error message?", "timestamp": 15},
+      {"speaker": "Customer", "text": "Yes, it says 'Failed to send'.", "timestamp": 18},
+      {"speaker": "Agent", "text": "Let me gather some more information. Which browser are you using?", "timestamp": 20},
+      {"speaker": "Customer", "text": "Chrome.", "timestamp": 22},
+      {"speaker": "Agent", "text": "Thank you. I see there was a service disruption earlier. Can you try again now?", "timestamp": 30},
+      {"speaker": "Customer", "text": "It works now. Thanks.", "timestamp": 35},
+      {"speaker": "Agent", "text": "Glad to hear it! Is there anything else I can help with?", "timestamp": 37},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 38},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 40}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 5},
+      {"name": "Customer Identity Verification", "start": 7, "end": 10},
+      {"name": "Customer Issue Verification", "start": 15, "end": 18},
+      {"name": "Information Gathering", "start": 20, "end": 22},
+      {"name": "Issue Confirmation", "start": 30, "end": 30},
+      {"name": "Effective Troubleshooting", "start": 30, "end": 35},
+      {"name": "Relay Resolution Steps", "start": 35, "end": 37},
+      {"name": "Customer Satisfaction", "start": 37, "end": 38},
+      {"name": "Relay Closure", "start": 40, "end": 40}
+    ]
+  },
+  {
+    "title": "Bank Feed Not Updating - Satisfied Customer",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, my bank feed hasn't updated since yesterday.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Good morning! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Sure, it's Green Thumb Ltd.", "timestamp": 4},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email address?", "timestamp": 6},
+      {"speaker": "Customer", "text": "jane@greenthumb.com", "timestamp": 7},
+      {"speaker": "Agent", "text": "Thank you, Jane. Can you describe the issue in more detail?", "timestamp": 9},
+      {"speaker": "Customer", "text": "The bank feed stopped updating yesterday afternoon.", "timestamp": 11},
+      {"speaker": "Agent", "text": "Let me check your account. One moment please.", "timestamp": 13},
+      {"speaker": "Agent", "text": "I see a connection error. Can you try refreshing the feed now?", "timestamp": 30},
+      {"speaker": "Customer", "text": "It worked! Thank you so much.", "timestamp": 35},
+      {"speaker": "Agent", "text": "Happy to help! Is there anything else?", "timestamp": 37},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 38},
+      {"speaker": "Agent", "text": "Thank you for using Xero. Have a great day!", "timestamp": 40}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 4},
+      {"name": "Customer Identity Verification", "start": 6, "end": 7},
+      {"name": "Customer Issue Verification", "start": 9, "end": 11},
+      {"name": "Information Gathering", "start": 13, "end": 30},
+      {"name": "Issue Confirmation", "start": 30, "end": 30},
+      {"name": "Effective Troubleshooting", "start": 30, "end": 35},
+      {"name": "Relay Resolution Steps", "start": 35, "end": 37},
+      {"name": "Customer Satisfaction", "start": 37, "end": 38},
+      {"name": "Relay Closure", "start": 40, "end": 40}
+    ]
+  },
+  {
+    "title": "Payroll Setup - New User, Repeats Steps",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, I need help setting up payroll.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Sure, it's Blue Sky Ltd.", "timestamp": 4},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 6},
+      {"speaker": "Customer", "text": "lisa@bluesky.com", "timestamp": 7},
+      {"speaker": "Agent", "text": "Thank you, Lisa. What issue are you having with payroll setup?", "timestamp": 9},
+      {"speaker": "Customer", "text": "I can't add employees.", "timestamp": 11},
+      {"speaker": "Agent", "text": "Let me gather some information. Are you getting an error?", "timestamp": 13},
+      {"speaker": "Customer", "text": "Yes, it says 'Permission denied'.", "timestamp": 15},
+      {"speaker": "Agent", "text": "Can you confirm you are logged in as an admin?", "timestamp": 17},
+      {"speaker": "Customer", "text": "Oh, I wasn't. Let me try again.", "timestamp": 19},
+      {"speaker": "Customer", "text": "Now it works! Thank you.", "timestamp": 25},
+      {"speaker": "Agent", "text": "Glad to help! Anything else?", "timestamp": 27},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 28},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 30}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 4},
+      {"name": "Customer Identity Verification", "start": 6, "end": 7},
+      {"name": "Customer Issue Verification", "start": 9, "end": 11},
+      {"name": "Information Gathering", "start": 13, "end": 17},
+      {"name": "Issue Confirmation", "start": 17, "end": 17},
+      {"name": "Effective Troubleshooting", "start": 17, "end": 25},
+      {"name": "Relay Resolution Steps", "start": 25, "end": 27},
+      {"name": "Customer Satisfaction", "start": 27, "end": 28},
+      {"name": "Relay Closure", "start": 30, "end": 30}
+    ]
+  },
+  {
+    "title": "GST Filing Confusion - Repeated Info Gathering",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, I'm confused about GST filing.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Sure, it's Kiwi Traders.", "timestamp": 4},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 6},
+      {"speaker": "Customer", "text": "peter@kiwitraders.co.nz", "timestamp": 7},
+      {"speaker": "Agent", "text": "What is your specific question about GST filing?", "timestamp": 9},
+      {"speaker": "Customer", "text": "I don't know which report to use.", "timestamp": 11},
+      {"speaker": "Agent", "text": "Let me gather some information. Are you on cash or accrual basis?", "timestamp": 13},
+      {"speaker": "Customer", "text": "Cash.", "timestamp": 15},
+      {"speaker": "Agent", "text": "Thank you. Are you filing monthly or quarterly?", "timestamp": 17},
+      {"speaker": "Customer", "text": "Quarterly.", "timestamp": 18},
+      {"speaker": "Agent", "text": "You should use the GST 101A report.", "timestamp": 20},
+      {"speaker": "Customer", "text": "Thank you!", "timestamp": 22},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 24},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 25},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 27}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 4},
+      {"name": "Customer Identity Verification", "start": 6, "end": 7},
+      {"name": "Customer Issue Verification", "start": 9, "end": 11},
+      {"name": "Information Gathering", "start": 13, "end": 18},
+      {"name": "Issue Confirmation", "start": 20, "end": 20},
+      {"name": "Relay Resolution Steps", "start": 20, "end": 22},
+      {"name": "Customer Satisfaction", "start": 22, "end": 25},
+      {"name": "Relay Closure", "start": 27, "end": 27}
+    ]
+  },
+  {
+    "title": "Subscription Cancellation - Upset Customer",
+    "transcript": [
+      {"speaker": "Customer", "text": "I want to cancel my subscription. I'm not happy.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello, thank you for contacting Xero. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Red Balloon Ltd.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 5},
+      {"speaker": "Customer", "text": "sue@redballoon.com", "timestamp": 6},
+      {"speaker": "Agent", "text": "Can you tell me why you want to cancel?", "timestamp": 8},
+      {"speaker": "Customer", "text": "It's too expensive and support is slow.", "timestamp": 10},
+      {"speaker": "Agent", "text": "I'm sorry to hear that. Let me see if I can help.", "timestamp": 12},
+      {"speaker": "Agent", "text": "Would you consider a discount or a call with a specialist?", "timestamp": 15},
+      {"speaker": "Customer", "text": "No, just cancel it.", "timestamp": 18},
+      {"speaker": "Agent", "text": "Understood. I've processed your cancellation. You'll receive a confirmation email shortly.", "timestamp": 25},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 27},
+      {"speaker": "Customer", "text": "No.", "timestamp": 28},
+      {"speaker": "Agent", "text": "Thank you for your feedback. Have a good day.", "timestamp": 30}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Customer Identity Verification", "start": 5, "end": 6},
+      {"name": "Customer Issue Verification", "start": 8, "end": 10},
+      {"name": "Information Gathering", "start": 12, "end": 15},
+      {"name": "Relay Resolution Steps", "start": 18, "end": 25},
+      {"name": "Customer Satisfaction", "start": 27, "end": 28},
+      {"name": "Relay Closure", "start": 30, "end": 30}
+    ]
+  },
+  {
+    "title": "Multi-Currency Setup - Complex, Satisfied",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, I need help setting up multi-currency.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Global Exports Ltd.", "timestamp": 4},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 6},
+      {"speaker": "Customer", "text": "alex@globalexports.com", "timestamp": 7},
+      {"speaker": "Agent", "text": "What currencies do you need to add?", "timestamp": 9},
+      {"speaker": "Customer", "text": "USD, EUR, and GBP.", "timestamp": 11},
+      {"speaker": "Agent", "text": "Let me check your subscription level.", "timestamp": 13},
+      {"speaker": "Agent", "text": "You have the correct plan. Please go to Settings > Currencies.", "timestamp": 20},
+      {"speaker": "Customer", "text": "Found it! Thanks.", "timestamp": 25},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 27},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 28},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 30}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 4},
+      {"name": "Customer Identity Verification", "start": 6, "end": 7},
+      {"name": "Customer Issue Verification", "start": 9, "end": 11},
+      {"name": "Information Gathering", "start": 13, "end": 20},
+      {"name": "Relay Resolution Steps", "start": 20, "end": 25},
+      {"name": "Customer Satisfaction", "start": 27, "end": 28},
+      {"name": "Relay Closure", "start": 30, "end": 30}
+    ]
+  },
+  {
+    "title": "User Permission Issue - Repeated Troubleshooting",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, I can't access reports.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Sunrise Bakery.", "timestamp": 4},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 6},
+      {"speaker": "Customer", "text": "emma@sunrisebakery.com", "timestamp": 7},
+      {"speaker": "Agent", "text": "What happens when you try to access reports?", "timestamp": 9},
+      {"speaker": "Customer", "text": "It says 'Permission denied'.", "timestamp": 11},
+      {"speaker": "Agent", "text": "Let me check your user role.", "timestamp": 13},
+      {"speaker": "Agent", "text": "You are set as a standard user. You need advisor access.", "timestamp": 20},
+      {"speaker": "Customer", "text": "Can you change it?", "timestamp": 22},
+      {"speaker": "Agent", "text": "Only an admin can change roles. Please contact your admin.", "timestamp": 25},
+      {"speaker": "Customer", "text": "Okay, will do. Thanks.", "timestamp": 30},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 32},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 33},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 35}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 4},
+      {"name": "Customer Identity Verification", "start": 6, "end": 7},
+      {"name": "Customer Issue Verification", "start": 9, "end": 11},
+      {"name": "Information Gathering", "start": 13, "end": 20},
+      {"name": "Effective Troubleshooting", "start": 20, "end": 25},
+      {"name": "Relay Resolution Steps", "start": 25, "end": 30},
+      {"name": "Customer Satisfaction", "start": 32, "end": 33},
+      {"name": "Relay Closure", "start": 35, "end": 35}
+    ]
+  },
+  {
+    "title": "Short Query - Satisfied Customer",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, can I export my contacts?", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "QuickBooks Switchers.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Yes, you can export contacts from the Contacts menu.", "timestamp": 5},
+      {"speaker": "Customer", "text": "Great, thanks!", "timestamp": 7},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 8},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 9},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 10}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Customer Identity Verification", "start": 3, "end": 3},
+      {"name": "Relay Resolution Steps", "start": 5, "end": 7},
+      {"name": "Customer Satisfaction", "start": 8, "end": 9},
+      {"name": "Relay Closure", "start": 10, "end": 10}
+    ]
+  },
+  {
+    "title": "Bank Reconciliation Issue - Frustrated, Long",
+    "transcript": [
+      {"speaker": "Customer", "text": "My bank reconciliation isn't working. I've tried everything!", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Harbor Cafe.", "timestamp": 4},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 6},
+      {"speaker": "Customer", "text": "mike@harborcafe.com", "timestamp": 7},
+      {"speaker": "Agent", "text": "Can you describe the issue in more detail?", "timestamp": 9},
+      {"speaker": "Customer", "text": "The transactions don't match up.", "timestamp": 11},
+      {"speaker": "Agent", "text": "Let me gather some information. Are you importing manually or automatically?", "timestamp": 13},
+      {"speaker": "Customer", "text": "Automatically.", "timestamp": 15},
+      {"speaker": "Agent", "text": "Let me check your account. One moment please.", "timestamp": 17},
+      {"speaker": "Agent", "text": "I see a duplicate import. Let me fix that.", "timestamp": 30},
+      {"speaker": "Agent", "text": "Please refresh your page.", "timestamp": 40},
+      {"speaker": "Customer", "text": "It's fixed! Thank you.", "timestamp": 45},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 47},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 48},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 50}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 4},
+      {"name": "Customer Identity Verification", "start": 6, "end": 7},
+      {"name": "Customer Issue Verification", "start": 9, "end": 11},
+      {"name": "Information Gathering", "start": 13, "end": 17},
+      {"name": "Issue Confirmation", "start": 30, "end": 30},
+      {"name": "Effective Troubleshooting", "start": 30, "end": 45},
+      {"name": "Relay Resolution Steps", "start": 45, "end": 47},
+      {"name": "Customer Satisfaction", "start": 47, "end": 48},
+      {"name": "Relay Closure", "start": 50, "end": 50}
+    ]
+  },
+  {
+    "title": "Invoice Template Customization - Satisfied, Repeats Info Gathering",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, how do I customize my invoice template?", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Design Studio Ltd.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 5},
+      {"speaker": "Customer", "text": "sara@designstudio.com", "timestamp": 6},
+      {"speaker": "Agent", "text": "What would you like to change on the template?", "timestamp": 8},
+      {"speaker": "Customer", "text": "I want to add my logo.", "timestamp": 10},
+      {"speaker": "Agent", "text": "Let me gather some information. What file format is your logo?", "timestamp": 12},
+      {"speaker": "Customer", "text": "PNG.", "timestamp": 13},
+      {"speaker": "Agent", "text": "Great, you can upload it in the template settings.", "timestamp": 15},
+      {"speaker": "Customer", "text": "Found it! Thanks.", "timestamp": 17},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 19},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 20},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 22}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Customer Identity Verification", "start": 5, "end": 6},
+      {"name": "Customer Issue Verification", "start": 8, "end": 10},
+      {"name": "Information Gathering", "start": 12, "end": 13},
+      {"name": "Relay Resolution Steps", "start": 15, "end": 17},
+      {"name": "Customer Satisfaction", "start": 19, "end": 20},
+      {"name": "Relay Closure", "start": 22, "end": 22}
+    ]
+  },
+  {
+    "title": "Long, Complex Audit Support - Multiple Steps Repeated",
+    "transcript": [
+      {"speaker": "Customer", "text": "I'm being audited and need help with reports.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Audit Ready Ltd.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 5},
+      {"speaker": "Customer", "text": "audit@ready.com", "timestamp": 6},
+      {"speaker": "Agent", "text": "What reports do you need?", "timestamp": 8},
+      {"speaker": "Customer", "text": "Profit & Loss, Balance Sheet, and GST.", "timestamp": 10},
+      {"speaker": "Agent", "text": "Let me gather some information. What period?", "timestamp": 12},
+      {"speaker": "Customer", "text": "Last financial year.", "timestamp": 13},
+      {"speaker": "Agent", "text": "Are you using tracking categories?", "timestamp": 15},
+      {"speaker": "Customer", "text": "Yes.", "timestamp": 16},
+      {"speaker": "Agent", "text": "Let me check your setup.", "timestamp": 18},
+      {"speaker": "Agent", "text": "You need to run each report separately for each category.", "timestamp": 30},
+      {"speaker": "Customer", "text": "That's a lot of work.", "timestamp": 35},
+      {"speaker": "Agent", "text": "I can guide you through it step by step.", "timestamp": 37},
+      {"speaker": "Agent", "text": "Let's start with Profit & Loss.", "timestamp": 40},
+      {"speaker": "Customer", "text": "Okay, ready.", "timestamp": 42},
+      {"speaker": "Agent", "text": "Go to Reports > Profit & Loss, select the period and category.", "timestamp": 45},
+      {"speaker": "Customer", "text": "Done.", "timestamp": 50},
+      {"speaker": "Agent", "text": "Repeat for each category.", "timestamp": 55},
+      {"speaker": "Customer", "text": "Got it. Thank you!", "timestamp": 60},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 62},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 63},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Good luck with your audit!", "timestamp": 65}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Customer Identity Verification", "start": 5, "end": 6},
+      {"name": "Customer Issue Verification", "start": 8, "end": 10},
+      {"name": "Information Gathering", "start": 12, "end": 18},
+      {"name": "Relay Resolution Steps", "start": 30, "end": 60},
+      {"name": "Customer Satisfaction", "start": 62, "end": 63},
+      {"name": "Relay Closure", "start": 65, "end": 65}
+    ]
+  },
+  {
+    "title": "Short, Simple Login Issue - Satisfied",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, I can't log in.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Quick Start Ltd.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 5},
+      {"speaker": "Customer", "text": "quick@start.com", "timestamp": 6},
+      {"speaker": "Agent", "text": "Let me reset your password.", "timestamp": 8},
+      {"speaker": "Customer", "text": "Got the email. I'm in!", "timestamp": 10},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 12},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 13},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 15}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Customer Identity Verification", "start": 5, "end": 6},
+      {"name": "Relay Resolution Steps", "start": 8, "end": 10},
+      {"name": "Customer Satisfaction", "start": 12, "end": 13},
+      {"name": "Relay Closure", "start": 15, "end": 15}
+    ]
+  },
+  {
+    "title": "Complex, Frustrated - Recurring Invoice Problem",
+    "transcript": [
+      {"speaker": "Customer", "text": "Recurring invoices aren't being sent. This is costing me money!", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "AutoBillers Ltd.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 5},
+      {"speaker": "Customer", "text": "auto@billers.com", "timestamp": 6},
+      {"speaker": "Agent", "text": "Can you describe the issue in more detail?", "timestamp": 8},
+      {"speaker": "Customer", "text": "The invoices are scheduled but not sent.", "timestamp": 10},
+      {"speaker": "Agent", "text": "Let me gather some information. Are you using templates?", "timestamp": 12},
+      {"speaker": "Customer", "text": "Yes.", "timestamp": 13},
+      {"speaker": "Agent", "text": "Let me check your account. One moment please.", "timestamp": 15},
+      {"speaker": "Agent", "text": "I see a configuration error. Let me fix that.", "timestamp": 30},
+      {"speaker": "Agent", "text": "Please try again now.", "timestamp": 40},
+      {"speaker": "Customer", "text": "It works now. Thank you.", "timestamp": 45},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 47},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 48},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 50}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Customer Identity Verification", "start": 5, "end": 6},
+      {"name": "Customer Issue Verification", "start": 8, "end": 10},
+      {"name": "Information Gathering", "start": 12, "end": 15},
+      {"name": "Effective Troubleshooting", "start": 15, "end": 40},
+      {"name": "Relay Resolution Steps", "start": 40, "end": 45},
+      {"name": "Customer Satisfaction", "start": 47, "end": 48},
+      {"name": "Relay Closure", "start": 50, "end": 50}
+    ]
+  },
+  {
+    "title": "Simple, Satisfied - Add User",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, how do I add a new user?", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Team Growth Ltd.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 5},
+      {"speaker": "Customer", "text": "growth@team.com", "timestamp": 6},
+      {"speaker": "Agent", "text": "Go to Settings > Users and click 'Invite a user'.", "timestamp": 8},
+      {"speaker": "Customer", "text": "Found it! Thanks.", "timestamp": 10},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 12},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 13},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 15}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Customer Identity Verification", "start": 5, "end": 6},
+      {"name": "Relay Resolution Steps", "start": 8, "end": 10},
+      {"name": "Customer Satisfaction", "start": 12, "end": 13},
+      {"name": "Relay Closure", "start": 15, "end": 15}
+    ]
+  },
+  {
+    "title": "Long, Frustrated - Data Import Issue",
+    "transcript": [
+      {"speaker": "Customer", "text": "My data import keeps failing. I'm getting desperate.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Import Pros Ltd.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 5},
+      {"speaker": "Customer", "text": "import@pros.com", "timestamp": 6},
+      {"speaker": "Agent", "text": "Can you describe the issue in more detail?", "timestamp": 8},
+      {"speaker": "Customer", "text": "The CSV file won't upload.", "timestamp": 10},
+      {"speaker": "Agent", "text": "Let me gather some information. What error do you see?", "timestamp": 12},
+      {"speaker": "Customer", "text": "'Invalid format'.", "timestamp": 13},
+      {"speaker": "Agent", "text": "Let me check your file.", "timestamp": 15},
+      {"speaker": "Agent", "text": "I see a missing column. Please add 'Account Code'.", "timestamp": 30},
+      {"speaker": "Customer", "text": "Added it. Now it works!", "timestamp": 40},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 42},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 43},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 45}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Customer Identity Verification", "start": 5, "end": 6},
+      {"name": "Customer Issue Verification", "start": 8, "end": 10},
+      {"name": "Information Gathering", "start": 12, "end": 15},
+      {"name": "Effective Troubleshooting", "start": 15, "end": 40},
+      {"name": "Relay Resolution Steps", "start": 40, "end": 42},
+      {"name": "Customer Satisfaction", "start": 42, "end": 43},
+      {"name": "Relay Closure", "start": 45, "end": 45}
+    ]
+  },
+  {
+    "title": "Short, Satisfied - Find Invoice",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, where can I find my invoices?", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Invoice Finders Ltd.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Go to Business > Invoices.", "timestamp": 5},
+      {"speaker": "Customer", "text": "Found it! Thanks.", "timestamp": 7},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 8},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 9},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 10}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Relay Resolution Steps", "start": 5, "end": 7},
+      {"name": "Customer Satisfaction", "start": 8, "end": 9},
+      {"name": "Relay Closure", "start": 10, "end": 10}
+    ]
+  },
+  {
+    "title": "Complex, Satisfied - Multiple Issues",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, I have a few issues: payroll and bank feeds.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "MultiBiz Ltd.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 5},
+      {"speaker": "Customer", "text": "multi@biz.com", "timestamp": 6},
+      {"speaker": "Agent", "text": "Let's start with payroll. What's the issue?", "timestamp": 8},
+      {"speaker": "Customer", "text": "Payslips aren't generating.", "timestamp": 10},
+      {"speaker": "Agent", "text": "Let me gather some information. Are employees set up?", "timestamp": 12},
+      {"speaker": "Customer", "text": "No, I missed that.", "timestamp": 13},
+      {"speaker": "Agent", "text": "Please add employees first.", "timestamp": 15},
+      {"speaker": "Customer", "text": "Done. Now payslips work!", "timestamp": 20},
+      {"speaker": "Agent", "text": "Now, about bank feeds?", "timestamp": 22},
+      {"speaker": "Customer", "text": "Feed not updating.", "timestamp": 23},
+      {"speaker": "Agent", "text": "Let me check your account.", "timestamp": 25},
+      {"speaker": "Agent", "text": "Try refreshing the feed.", "timestamp": 30},
+      {"speaker": "Customer", "text": "It works!", "timestamp": 35},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 37},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 38},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 40}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Customer Identity Verification", "start": 5, "end": 6},
+      {"name": "Customer Issue Verification", "start": 8, "end": 10},
+      {"name": "Information Gathering", "start": 12, "end": 13},
+      {"name": "Relay Resolution Steps", "start": 15, "end": 20},
+      {"name": "Customer Issue Verification", "start": 22, "end": 23},
+      {"name": "Information Gathering", "start": 25, "end": 30},
+      {"name": "Relay Resolution Steps", "start": 30, "end": 35},
+      {"name": "Customer Satisfaction", "start": 37, "end": 38},
+      {"name": "Relay Closure", "start": 40, "end": 40}
+    ]
+  },
+  {
+    "title": "Short, Satisfied - Reset 2FA",
+    "transcript": [
+      {"speaker": "Customer", "text": "Hi, I need to reset my two-factor authentication.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Secure Books Ltd.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 5},
+      {"speaker": "Customer", "text": "secure@books.com", "timestamp": 6},
+      {"speaker": "Agent", "text": "I've sent you a reset link. Please check your email.", "timestamp": 8},
+      {"speaker": "Customer", "text": "Got it. All set!", "timestamp": 10},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 12},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 13},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 15}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Customer Identity Verification", "start": 5, "end": 6},
+      {"name": "Relay Resolution Steps", "start": 8, "end": 10},
+      {"name": "Customer Satisfaction", "start": 12, "end": 13},
+      {"name": "Relay Closure", "start": 15, "end": 15}
+    ]
+  },
+  {
+    "title": "Complex, Frustrated - Payroll Tax Calculation Error",
+    "transcript": [
+      {"speaker": "Customer", "text": "Payroll tax is being calculated wrong for one employee.", "timestamp": 0},
+      {"speaker": "Agent", "text": "Hello! Welcome to Xero support. May I have your business name?", "timestamp": 2},
+      {"speaker": "Customer", "text": "Payroll Fixers Ltd.", "timestamp": 3},
+      {"speaker": "Agent", "text": "Thank you. Can you confirm your email?", "timestamp": 5},
+      {"speaker": "Customer", "text": "payroll@fixers.com", "timestamp": 6},
+      {"speaker": "Agent", "text": "Which employee is affected?", "timestamp": 8},
+      {"speaker": "Customer", "text": "Jane Smith.", "timestamp": 9},
+      {"speaker": "Agent", "text": "Let me gather some information. Is she on a special tax code?", "timestamp": 11},
+      {"speaker": "Customer", "text": "Yes, she is.", "timestamp": 12},
+      {"speaker": "Agent", "text": "Let me check your payroll settings.", "timestamp": 14},
+      {"speaker": "Agent", "text": "I see the wrong code was entered. I've corrected it.", "timestamp": 20},
+      {"speaker": "Customer", "text": "Thank you! That fixed it.", "timestamp": 25},
+      {"speaker": "Agent", "text": "Is there anything else I can help with?", "timestamp": 27},
+      {"speaker": "Customer", "text": "No, that's all.", "timestamp": 28},
+      {"speaker": "Agent", "text": "Thank you for contacting Xero. Have a great day!", "timestamp": 30}
+    ],
+    "mechanics": [
+      {"name": "Warm Greeting", "start": 2, "end": 3},
+      {"name": "Customer Identity Verification", "start": 5, "end": 6},
+      {"name": "Customer Issue Verification", "start": 8, "end": 9},
+      {"name": "Information Gathering", "start": 11, "end": 14},
+      {"name": "Effective Troubleshooting", "start": 14, "end": 20},
+      {"name": "Relay Resolution Steps", "start": 20, "end": 25},
+      {"name": "Customer Satisfaction", "start": 27, "end": 28},
+      {"name": "Relay Closure", "start": 30, "end": 30}
+    ]
+  }
+]
